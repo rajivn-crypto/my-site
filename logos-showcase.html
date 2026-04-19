@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RedGuard — Logo Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:       #06080b;
+      --surface:  #0f1318;
+      --border:   #1c2530;
+      --accent:   #d91b35;
+      --text:     #edf0f4;
+      --text-dim: #8a95a4;
+      --radius:   6px;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'JetBrains Mono', monospace;
+      min-height: 100vh;
+      padding: 4rem 2rem 5rem;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page-header {
+      max-width: 1000px;
+      margin: 0 auto 4rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 2rem;
+    }
+    .page-header h1 {
+      font-family: 'Unbounded', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.4rem;
+    }
+    .page-header h1 span { color: var(--accent); }
+    .page-header p {
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      color: var(--text-dim);
+      text-transform: uppercase;
+    }
+
+    .logo-section {
+      max-width: 1000px;
+      margin: 0 auto 4rem;
+    }
+
+    .section-label {
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .section-label::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    .logo-desc {
+      font-size: 0.68rem;
+      letter-spacing: 0.06em;
+      color: var(--text-dim);
+      margin-bottom: 1.5rem;
+    }
+
+    .preview-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .preview-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 3.5rem 2.5rem;
+      position: relative;
+      min-height: 200px;
+      gap: 0;
+    }
+    .preview-box--dark  { background: #06080b; color: #edf0f4; }
+    .preview-box--light { background: #ffffff; color: #0f1318; }
+
+    .preview-box svg {
+      width: 100%;
+      max-width: 320px;
+      height: auto;
+      display: block;
+    }
+
+    /* Logo 2 gets smaller max-width since it's naturally narrower */
+    .preview-box.v2 svg {
+      max-width: 200px;
+    }
+
+    .preview-tag {
+      position: absolute;
+      top: 12px;
+      left: 14px;
+      font-size: 0.6rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      opacity: 0.35;
+    }
+    .preview-box--dark  .preview-tag { color: #edf0f4; }
+    .preview-box--light .preview-tag { color: #0f1318; }
+
+    /* Utility: swap between checkerboard and solid for transparency viz */
+    .preview-box--transparent-check {
+      background-image:
+        linear-gradient(45deg, #e5e5e5 25%, transparent 25%),
+        linear-gradient(-45deg, #e5e5e5 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #e5e5e5 75%),
+        linear-gradient(-45deg, transparent 75%, #e5e5e5 75%);
+      background-size: 16px 16px;
+      background-position: 0 0, 0 8px, 8px -8px, -8px 0px;
+      background-color: #ffffff;
+    }
+
+    @media (max-width: 600px) {
+      .preview-grid { grid-template-columns: 1fr; }
+      body { padding: 2.5rem 1rem 4rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="page-header">
+    <h1><span>Red</span>Guard — Logo Options</h1>
+    <p>Comparison across dark and light backgrounds · Colors: #d91b35 / #edf0f4 / #0f1318</p>
+  </header>
+
+  <!-- ─── Logo V1: Mark + Wordmark ─── -->
+  <div class="logo-section">
+    <div class="section-label">Logo 01 — Mark + Wordmark</div>
+    <p class="logo-desc">Split diamond icon (attack / guard duality) paired with REDGUARD wordmark. Unbounded 700.</p>
+    <div class="preview-grid">
+
+      <!-- Dark background -->
+      <div class="preview-box preview-box--dark">
+        <span class="preview-tag">On dark</span>
+        <svg viewBox="0 0 280 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M 3,33 L 33,3 L 33,63 Z" fill="#d91b35"/>
+          <path d="M 33,3 L 63,33 L 33,63 Z" fill="none" stroke="#d91b35" stroke-width="2" stroke-linejoin="miter"/>
+          <text x="72" y="42" font-family="'Unbounded', 'Arial Black', sans-serif" font-size="24" font-weight="700" textLength="200" lengthAdjust="spacingAndGlyphs">
+            <tspan fill="#d91b35">RED</tspan><tspan fill="#edf0f4">GUARD</tspan>
+          </text>
+        </svg>
+      </div>
+
+      <!-- Light background -->
+      <div class="preview-box preview-box--light">
+        <span class="preview-tag">On light</span>
+        <svg viewBox="0 0 280 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M 3,33 L 33,3 L 33,63 Z" fill="#d91b35"/>
+          <path d="M 33,3 L 63,33 L 33,63 Z" fill="none" stroke="#d91b35" stroke-width="2" stroke-linejoin="miter"/>
+          <text x="72" y="42" font-family="'Unbounded', 'Arial Black', sans-serif" font-size="24" font-weight="700" textLength="200" lengthAdjust="spacingAndGlyphs">
+            <tspan fill="#d91b35">RED</tspan><tspan fill="#0f1318">GUARD</tspan>
+          </text>
+        </svg>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ─── Logo V2: Typographic ─── -->
+  <div class="logo-section">
+    <div class="section-label">Logo 02 — Typographic</div>
+    <p class="logo-desc">Stacked two-line wordmark. RED at maximum weight, hairline rule, GUARD tracked out. Unbounded 900 / 400.</p>
+    <div class="preview-grid">
+
+      <!-- Dark background -->
+      <div class="preview-box preview-box--dark v2">
+        <span class="preview-tag">On dark</span>
+        <svg viewBox="0 0 220 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <text x="10" y="56" font-family="'Unbounded', 'Arial Black', sans-serif" font-size="56" font-weight="900" fill="#d91b35" textLength="200" lengthAdjust="spacingAndGlyphs">RED</text>
+          <line x1="10" y1="66" x2="210" y2="66" stroke="#d91b35" stroke-width="1"/>
+          <text x="10" y="100" font-family="'Unbounded', 'Arial Black', sans-serif" font-size="26" font-weight="400" fill="#edf0f4" textLength="200" lengthAdjust="spacingAndGlyphs">GUARD</text>
+        </svg>
+      </div>
+
+      <!-- Light background -->
+      <div class="preview-box preview-box--light v2">
+        <span class="preview-tag">On light</span>
+        <svg viewBox="0 0 220 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <text x="10" y="56" font-family="'Unbounded', 'Arial Black', sans-serif" font-size="56" font-weight="900" fill="#d91b35" textLength="200" lengthAdjust="spacingAndGlyphs">RED</text>
+          <line x1="10" y1="66" x2="210" y2="66" stroke="#d91b35" stroke-width="1"/>
+          <text x="10" y="100" font-family="'Unbounded', 'Arial Black', sans-serif" font-size="26" font-weight="400" fill="#0f1318" textLength="200" lengthAdjust="spacingAndGlyphs">GUARD</text>
+        </svg>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ─── Small scale test ─── -->
+  <div class="logo-section">
+    <div class="section-label">Small Scale — Legibility Check</div>
+    <p class="logo-desc">Both marks at 50% size — verify readability at small use cases (nav bar, favicons, signatures).</p>
+    <div class="preview-grid">
+
+      <div class="preview-box preview-box--dark" style="padding: 2rem;">
+        <span class="preview-tag">Logo 01 · small</span>
+        <svg viewBox="0 0 280 66" fill="none" xmlns="http://www.w3.org/2000/svg" style="max-width:180px;">
+          <path d="M 3,33 L 33,3 L 33,63 Z" fill="#d91b35"/>
+          <path d="M 33,3 L 63,33 L 33,63 Z" fill="none" stroke="#d91b35" stroke-width="2" stroke-linejoin="miter"/>
+          <text x="72" y="42" font-family="'Unbounded', 'Arial Black', sans-serif" font-size="24" font-weight="700" textLength="200" lengthAdjust="spacingAndGlyphs">
+            <tspan fill="#d91b35">RED</tspan><tspan fill="#edf0f4">GUARD</tspan>
+          </text>
+        </svg>
+      </div>
+
+      <div class="preview-box preview-box--dark" style="padding: 2rem;">
+        <span class="preview-tag">Logo 02 · small</span>
+        <svg viewBox="0 0 220 110" fill="none" xmlns="http://www.w3.org/2000/svg" style="max-width:130px;">
+          <text x="10" y="56" font-family="'Unbounded', 'Arial Black', sans-serif" font-size="56" font-weight="900" fill="#d91b35" textLength="200" lengthAdjust="spacingAndGlyphs">RED</text>
+          <line x1="10" y1="66" x2="210" y2="66" stroke="#d91b35" stroke-width="1"/>
+          <text x="10" y="100" font-family="'Unbounded', 'Arial Black', sans-serif" font-size="26" font-weight="400" fill="#edf0f4" textLength="200" lengthAdjust="spacingAndGlyphs">GUARD</text>
+        </svg>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

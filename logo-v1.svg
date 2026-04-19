@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 66" fill="none" role="img" aria-label="RedGuard logo">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@700&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- Mark: split diamond — left half filled (attack), right half outlined (guard) -->
+  <path d="M 3,33 L 33,3 L 33,63 Z" fill="#d91b35"/>
+  <path d="M 33,3 L 63,33 L 33,63 Z" fill="none" stroke="#d91b35" stroke-width="2" stroke-linejoin="miter"/>
+
+  <!-- Wordmark -->
+  <text
+    x="72"
+    y="42"
+    font-family="'Unbounded', 'Arial Black', sans-serif"
+    font-size="24"
+    font-weight="700"
+    textLength="200"
+    lengthAdjust="spacingAndGlyphs"
+    letter-spacing="-0.01em"
+  >
+    <tspan fill="#d91b35">RED</tspan><tspan fill="currentColor">GUARD</tspan>
+  </text>
+</svg>

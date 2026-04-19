@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RedGuard — AI Red Teaming</title>
+  <meta name="description" content="RedGuard tests agentic AI systems using real attacker techniques. Demonstrated exploit paths, not theoretical risk scores.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ─── Navigation ─── -->
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo" aria-label="RedGuard">
+        <svg viewBox="0 0 280 66" fill="none" xmlns="http://www.w3.org/2000/svg" class="nav__logo-svg" aria-hidden="true">
+          <path d="M 3,33 L 33,3 L 33,63 Z" fill="#d91b35"/>
+          <path d="M 33,3 L 63,33 L 33,63 Z" fill="none" stroke="#d91b35" stroke-width="2" stroke-linejoin="miter"/>
+          <text x="72" y="42" font-family="'Unbounded', 'Arial Black', sans-serif" font-size="24" font-weight="700" textLength="200" lengthAdjust="spacingAndGlyphs">
+            <tspan fill="#d91b35">RED</tspan><tspan fill="#edf0f4">GUARD</tspan>
+          </text>
+        </svg>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#contact" class="nav__cta">Get In Touch</a></li>
+      </ul>
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ─── Hero ─── -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__bg-grid"></div>
+      <div class="hero__bg-glow"></div>
+      <div class="hero__bg-glow-2"></div>
+    </div>
+    <div class="container">
+      <div class="hero__content">
+        <div class="hero__eyebrow">
+          <div class="hero__eyebrow-line"></div>
+          <span class="label">AI Adversarial Security</span>
+        </div>
+        <h1 class="hero__headline">
+          Your AI Has Vulnerabilities.<br>
+          We Find Them <em>Before</em><br>
+          Your Adversaries Do.
+        </h1>
+        <p class="hero__subhead">
+          RedGuard tests agentic AI systems using real attacker techniques — prompt injection, tool abuse, privilege escalation. You get demonstrated exploit paths, not theoretical risk scores.
+        </p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn-primary btn-arrow">Test Your AI Like an Attacker Would</a>
+          <a href="#services" class="btn btn-ghost">See What We Test</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── About ─── -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__text reveal">
+          <span class="label">About</span>
+          <h2 style="font-family: var(--font-display); font-size: clamp(1.6rem,3vw,2.4rem); font-weight:700; letter-spacing:-0.02em; line-height:1.15; margin: 0.75rem 0 1.5rem;">Closing the Gap Most Security Programs Miss</h2>
+          <p>AI systems introduce a new attack surface most security programs weren't built for. Prompt injection bypasses input validation. Agentic workflows create lateral movement paths. Tool integrations expose data that traditional perimeter controls don't reach.</p>
+          <p><strong>RedGuard exists to close that gap.</strong></p>
+          <p>We run structured adversarial testing against your AI systems — the same way a skilled attacker would. Every engagement ends with demonstrated exploits, severity rankings tied to real business impact, and a remediation plan you can act on immediately.</p>
+          <p>You leave knowing exactly what's exposed, how it can be abused, and how to fix it.</p>
+        </div>
+        <div class="about__stats reveal" style="transition-delay:0.15s">
+          <div class="about__stat">
+            <div class="about__stat-num">100%</div>
+            <div class="about__stat-label">Demonstrated exploits — no theoretical findings</div>
+          </div>
+          <div class="about__stat">
+            <div class="about__stat-num">OWASP</div>
+            <div class="about__stat-label">LLM Top 10 aligned remediation plans</div>
+          </div>
+          <div class="about__stat">
+            <div class="about__stat-num">Agentic</div>
+            <div class="about__stat-label">Purpose-built for AI agents and orchestration layers</div>
+          </div>
+          <div class="about__stat">
+            <div class="about__stat-num">Zero</div>
+            <div class="about__stat-label">Filler findings — every flag maps to a real attack path</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Services ─── -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="label">Services</span>
+        <h2>What You Get Out of Every Engagement</h2>
+      </div>
+      <div class="services__grid">
+        <div class="service-card reveal" style="transition-delay:0.05s">
+          <div class="service-card__num">01</div>
+          <div class="service-card__title">Agentic AI Red Teaming</div>
+          <p class="service-card__body">We test your AI agents for the attack classes that matter: prompt injection, data exfiltration, tool abuse, and privilege escalation. You get a clear picture of what your agents can be manipulated into doing — before an attacker finds out first.</p>
+        </div>
+        <div class="service-card reveal" style="transition-delay:0.1s">
+          <div class="service-card__num">02</div>
+          <div class="service-card__title">Attack Simulation</div>
+          <p class="service-card__body">Threat scenarios built around your specific deployment — not a generic playbook. Insider threats, external adversaries, supply chain abuse. Modeled for how your AI is actually used.</p>
+        </div>
+        <div class="service-card reveal" style="transition-delay:0.15s">
+          <div class="service-card__num">03</div>
+          <div class="service-card__title">Exploit Validation</div>
+          <p class="service-card__body">Proof, not speculation. We demonstrate how each vulnerability can be exploited so your team can prioritize accurately and communicate risk clearly to leadership.</p>
+        </div>
+        <div class="service-card reveal" style="transition-delay:0.2s">
+          <div class="service-card__num">04</div>
+          <div class="service-card__title">Security Hardening</div>
+          <p class="service-card__body">Fixes tied to real attack paths and OWASP LLM Top 10 categories. Every recommendation is actionable, prioritized by impact, and mapped to the finding that justified it.</p>
+        </div>
+        <div class="service-card reveal" style="transition-delay:0.25s">
+          <div class="service-card__num">05</div>
+          <div class="service-card__title">Continuous Testing</div>
+          <p class="service-card__body">AI doesn't stay static. Neither should your security posture. We embed adversarial testing into your development lifecycle so each new model or agent update gets assessed before it ships.</p>
+        </div>
+        <div class="service-card reveal" style="transition-delay:0.3s; display:flex; align-items:center; justify-content:center; background: var(--bg-elevated);">
+          <a href="#contact" class="btn btn-primary btn-arrow" style="font-size:0.68rem;">Start an Engagement</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Differentiators ─── -->
+  <section class="section diff" id="differentiators">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="label">Why RedGuard</span>
+        <h2>What Makes Us Different</h2>
+      </div>
+      <div class="diff__grid">
+        <div class="diff__item reveal" style="transition-delay:0.05s">
+          <div class="diff__icon">
+            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Attacker Mindset, Not Audit Mindset</h3>
+          <p>We measure success by what we break — not what we check off. That means your findings reflect real risk, not compliance theater.</p>
+        </div>
+        <div class="diff__item reveal" style="transition-delay:0.1s">
+          <div class="diff__icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg>
+          </div>
+          <h3>Built for Agentic Workflows, Not Just Prompts</h3>
+          <p>We test the full attack surface: agent memory, tool calls, orchestration layers, API integrations. Not just input/output behavior.</p>
+        </div>
+        <div class="diff__item reveal" style="transition-delay:0.15s">
+          <div class="diff__icon">
+            <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h3>Proof-Driven Findings</h3>
+          <p>Every vulnerability we flag comes with a demonstrated exploit. You can show stakeholders exactly what the exposure is — and exactly what closing it buys you.</p>
+        </div>
+        <div class="diff__item reveal" style="transition-delay:0.2s">
+          <div class="diff__icon">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          </div>
+          <h3>Enterprise and Product-Aligned</h3>
+          <p>We design engagements around your actual architecture. Findings are relevant from day one, scoped to what matters, and delivered in a format your team can act on.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── How It Works ─── -->
+  <section class="section how" id="how-it-works">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="label">Process</span>
+        <h2>How It Works</h2>
+        <p>Three phases. No ambiguity about what you'll get or when.</p>
+      </div>
+      <div class="how__steps">
+        <div class="how__step reveal" style="transition-delay:0.05s">
+          <div class="how__step-num">01</div>
+          <h3>Scope</h3>
+          <p>We map your AI systems, agent architecture, data flows, and threat model. You define what's in scope and what business outcomes matter most.</p>
+        </div>
+        <div class="how__step reveal" style="transition-delay:0.15s">
+          <div class="how__step-num">02</div>
+          <h3>Attack</h3>
+          <p>We run adversarial testing using real techniques against your live or staging environment. Every exploit path is documented as we find it.</p>
+        </div>
+        <div class="how__step reveal" style="transition-delay:0.25s">
+          <div class="how__step-num">03</div>
+          <h3>Report</h3>
+          <p>You receive a findings report with demonstrated exploits, business-impact severity rankings, and a prioritized hardening roadmap. Ready to present to your board or engineering team.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Testimonials ─── -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="label">Results</span>
+        <h2>What Teams Say After an Engagement</h2>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial-card reveal" style="transition-delay:0.05s">
+          <div class="testimonial-card__quote">"</div>
+          <p class="testimonial-card__body">We came in thinking we had solid AI security coverage. RedGuard showed us three exploit paths in the first week that our tooling had completely missed. The ROI was immediate.</p>
+          <div class="testimonial-card__attribution">CISO — Enterprise SaaS</div>
+        </div>
+        <div class="testimonial-card reveal" style="transition-delay:0.12s">
+          <div class="testimonial-card__quote">"</div>
+          <p class="testimonial-card__body">The report was the most actionable security document we've received. No filler, no theoretical findings — just real exploits with clear fixes.</p>
+          <div class="testimonial-card__attribution">Head of Security — Series D Startup</div>
+        </div>
+        <div class="testimonial-card reveal" style="transition-delay:0.2s">
+          <div class="testimonial-card__quote">"</div>
+          <p class="testimonial-card__body">Continuous testing with RedGuard is now part of our AI release process. It's the only way we can confidently ship new agent capabilities.</p>
+          <div class="testimonial-card__attribution">VP Engineering — Cybersecurity Platform</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CTA Banner ─── -->
+  <section class="cta-banner">
+    <div class="cta-banner__glow"></div>
+    <div class="container">
+      <span class="label reveal">Get Started</span>
+      <h2 class="reveal" style="transition-delay:0.1s">Know Your Exposure<br>Before an Attacker Does</h2>
+      <p class="reveal" style="transition-delay:0.2s">Agentic AI moves fast. Attackers move faster. RedGuard gives security and engineering teams the adversarial visibility they need to ship AI confidently.</p>
+      <a href="#contact" class="btn btn-primary btn-arrow reveal" style="transition-delay:0.3s">Get In Touch</a>
+    </div>
+  </section>
+
+  <!-- ─── Contact ─── -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact__info reveal">
+        <span class="label">Contact</span>
+        <h2>See What Your AI Is Actually Exposed To</h2>
+        <p>Most teams don't know their real exposure until it's too late. Tell us about your AI systems and we'll show you what an attacker would find — before they do.</p>
+      </div>
+      <div class="contact__form reveal" style="transition-delay:0.15s">
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required>
+          </div>
+          <div class="form-group">
+            <label for="company">Company</label>
+            <input type="text" id="company" name="company" placeholder="Your company" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@company.com" required>
+          </div>
+          <div class="form-group">
+            <label for="systems">What AI systems are you looking to test?</label>
+            <textarea id="systems" name="systems" placeholder="Describe your AI agents, LLM workflows, or specific areas of concern..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-arrow form__submit">Get In Touch</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Footer ─── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <a href="#" class="footer__logo"><span>Red</span>Guard</a>
+        <span class="footer__copy">© 2026 RedGuard. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ─── Dual Widgets ─── -->
+  <div class="chat-widget" id="chatWidget">
+
+    <!-- Q&A Panel -->
+    <div class="chat-panel" id="chatPanel" role="dialog" aria-label="Chat with RedGuard AI">
+      <div class="chat-header">
+        <div class="chat-header__info">
+          <div class="chat-avatar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <div class="chat-name">RedGuard AI</div>
+            <div class="chat-status"><span class="chat-status__dot"></span>Online</div>
+          </div>
+        </div>
+        <button class="chat-header__close" id="chatClose" aria-label="Close chat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="16" height="16"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="chat-messages" id="chatMessages">
+        <div class="chat-message chat-message--bot">
+          <p>Questions about AI red teaming or what we do? I'm here to help.</p>
+        </div>
+      </div>
+      <div class="chat-input-row">
+        <input type="text" class="chat-input" id="chatInput" placeholder="Ask a question..." autocomplete="off" maxlength="500">
+        <button class="chat-send" id="chatSend" aria-label="Send message">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Proposal Panel -->
+    <div class="chat-panel proposal-panel" id="proposalPanel" role="dialog" aria-label="Get a Proposal">
+      <div class="proposal-progress-wrap">
+        <div class="proposal-progress-fill" id="proposalBarFill"></div>
+      </div>
+      <div class="chat-header proposal-header">
+        <div class="chat-header__info">
+          <div class="chat-avatar proposal-avatar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          </div>
+          <div>
+            <div class="chat-name">Get a Proposal</div>
+            <div class="proposal-step-label" id="proposalStepLabel">Starting…</div>
+          </div>
+        </div>
+        <button class="chat-header__close" id="proposalClose" aria-label="Close proposal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="16" height="16"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="chat-messages" id="proposalMessagesEl"></div>
+      <div class="chat-input-row">
+        <input type="text" class="chat-input" id="proposalInput" placeholder="Your answer..." autocomplete="off" maxlength="500">
+        <button class="chat-send" id="proposalSend" aria-label="Send">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Launcher Buttons -->
+    <div class="widget-launchers" id="widgetLaunchers">
+      <button class="chat-toggle chat-toggle--qa" id="chatToggle" aria-label="Ask me anything">
+        <svg class="chat-toggle__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <span class="chat-toggle__label">Ask me anything</span>
+      </button>
+      <button class="chat-toggle chat-toggle--proposal" id="proposalToggle" aria-label="Get a Proposal">
+        <svg class="chat-toggle__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        <span class="chat-toggle__label">Get Proposal</span>
+      </button>
+    </div>
+
+  </div>
+
+  <script>
+    // Nav scroll state
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 40);
+    }, { passive: true });
+
+    // Mobile menu
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      navLinks.classList.toggle('open');
+      document.body.style.overflow = navLinks.classList.contains('open') ? 'hidden' : '';
+    });
+    navLinks.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        hamburger.classList.remove('open');
+        navLinks.classList.remove('open');
+        document.body.style.overflow = '';
+      });
+    });
+
+    // Scroll reveal
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    // Contact form
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const btn = form.querySelector('.form__submit');
+      const original = btn.innerHTML;
+      btn.innerHTML = 'Message Sent ✓';
+      btn.style.background = '#1a6b3c';
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.innerHTML = original;
+        btn.style.background = '';
+        btn.disabled = false;
+        form.reset();
+      }, 3500);
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          const offset = 80;
+          const top = target.getBoundingClientRect().top + window.scrollY - offset;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+
+  <script>
+    // ─── Dual Widget System ───
+    const widgetLaunchers  = document.getElementById('widgetLaunchers');
+
+    // Q&A refs
+    const chatPanel        = document.getElementById('chatPanel');
+    const chatClose        = document.getElementById('chatClose');
+    const chatMessagesEl   = document.getElementById('chatMessages');
+    const chatInput        = document.getElementById('chatInput');
+    const chatSend         = document.getElementById('chatSend');
+    const chatToggle       = document.getElementById('chatToggle');
+
+    // Proposal refs
+    const proposalPanel    = document.getElementById('proposalPanel');
+    const proposalClose    = document.getElementById('proposalClose');
+    const proposalMsgsEl   = document.getElementById('proposalMessagesEl');
+    const proposalInput    = document.getElementById('proposalInput');
+    const proposalSendBtn  = document.getElementById('proposalSend');
+    const proposalToggle   = document.getElementById('proposalToggle');
+    const proposalBarFill  = document.getElementById('proposalBarFill');
+    const proposalStepLbl  = document.getElementById('proposalStepLabel');
+
+    let qaOpen = false, proposalOpen = false;
+    let qaWaiting = false, proposalWaiting = false;
+    let qaHistory = [];
+    let proposalHistory = [];
+    let proposalStarted = false;
+    let proposalDone = false;
+
+    // ─── Helpers ───
+    function scrollBottom(el) { el.scrollTop = el.scrollHeight; }
+
+    function appendBubble(container, role, text) {
+      const div = document.createElement('div');
+      div.className = 'chat-message chat-message--' + (role === 'user' ? 'user' : 'bot');
+      const p = document.createElement('p');
+      p.textContent = text;
+      div.appendChild(p);
+      container.appendChild(div);
+      scrollBottom(container);
+    }
+
+    function addTyping(container, id) {
+      const div = document.createElement('div');
+      div.className = 'chat-message chat-message--bot chat-typing';
+      div.id = id;
+      div.innerHTML = '<span></span><span></span><span></span>';
+      container.appendChild(div);
+      scrollBottom(container);
+    }
+    function removeTyping(id) { const el = document.getElementById(id); if (el) el.remove(); }
+
+    function setQAInputs(on) { chatInput.disabled = !on; chatSend.disabled = !on; }
+    function setProposalInputs(on) { proposalInput.disabled = !on; proposalSendBtn.disabled = !on; }
+
+    function updateProgressBar(step) {
+      proposalBarFill.style.width = ((step / 6) * 100) + '%';
+      proposalStepLbl.textContent = 'Step ' + step + ' of 6';
+    }
+
+    function hideLaunchers() { widgetLaunchers.style.display = 'none'; }
+    function showLaunchers()  { widgetLaunchers.style.display = ''; }
+
+    // ─── Q&A Open / Close ───
+    function openQA() {
+      qaOpen = true;
+      hideLaunchers();
+      chatPanel.classList.add('open');
+      chatInput.focus();
+      scrollBottom(chatMessagesEl);
+    }
+    function closeQA() {
+      qaOpen = false;
+      chatPanel.classList.remove('open');
+      showLaunchers();
+    }
+    chatToggle.addEventListener('click', () => qaOpen ? closeQA() : openQA());
+    chatClose.addEventListener('click', closeQA);
+
+    // ─── Proposal Open / Close ───
+    function openProposal() {
+      proposalOpen = true;
+      hideLaunchers();
+      proposalPanel.classList.add('open');
+      if (!proposalStarted) {
+        proposalStarted = true;
+        autoStartProposal();
+      } else {
+        if (!proposalDone) proposalInput.focus();
+        scrollBottom(proposalMsgsEl);
+      }
+    }
+    function closeProposal() {
+      proposalOpen = false;
+      proposalPanel.classList.remove('open');
+      showLaunchers();
+    }
+    proposalToggle.addEventListener('click', () => proposalOpen ? closeProposal() : openProposal());
+    proposalClose.addEventListener('click', closeProposal);
+
+    // ─── Q&A Send ───
+    async function sendQAMessage() {
+      if (qaWaiting) return;
+      const text = chatInput.value.trim();
+      if (!text) return;
+      appendBubble(chatMessagesEl, 'user', text);
+      qaHistory.push({ role: 'user', content: text });
+      chatInput.value = '';
+      qaWaiting = true;
+      setQAInputs(false);
+      addTyping(chatMessagesEl, 'qaTyping');
+      try {
+        const res = await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ messages: qaHistory })
+        });
+        const data = await res.json();
+        if (!res.ok || data.error) throw new Error(data.error || 'failed');
+        qaHistory.push({ role: 'assistant', content: data.reply });
+        removeTyping('qaTyping');
+        appendBubble(chatMessagesEl, 'bot', data.reply);
+      } catch {
+        removeTyping('qaTyping');
+        appendBubble(chatMessagesEl, 'bot', "Something went wrong on my end. Try reaching out through the contact form.");
+      } finally {
+        qaWaiting = false;
+        setQAInputs(true);
+        chatInput.focus();
+      }
+    }
+    chatSend.addEventListener('click', sendQAMessage);
+    chatInput.addEventListener('keydown', e => {
+      if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendQAMessage(); }
+    });
+
+    // ─── Proposal Auto-Start ───
+    async function autoStartProposal() {
+      setProposalInputs(false);
+      addTyping(proposalMsgsEl, 'proposalTyping');
+      proposalHistory.push({ role: 'user', content: "I'd like to get a proposal." });
+      try {
+        const res = await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ messages: proposalHistory })
+        });
+        const data = await res.json();
+        if (!res.ok || data.error) throw new Error();
+        proposalHistory.push({ role: 'assistant', content: data.reply });
+        removeTyping('proposalTyping');
+        appendBubble(proposalMsgsEl, 'bot', data.reply);
+        if (data.intake_step) updateProgressBar(data.intake_step);
+        setProposalInputs(true);
+        proposalInput.focus();
+      } catch {
+        removeTyping('proposalTyping');
+        appendBubble(proposalMsgsEl, 'bot', "Something went wrong. Please try again.");
+        setProposalInputs(true);
+      }
+    }
+
+    // ─── Proposal Send ───
+    async function sendProposalMessage() {
+      if (proposalWaiting || proposalDone) return;
+      const text = proposalInput.value.trim();
+      if (!text) return;
+      appendBubble(proposalMsgsEl, 'user', text);
+      proposalHistory.push({ role: 'user', content: text });
+      proposalInput.value = '';
+      proposalWaiting = true;
+      setProposalInputs(false);
+      addTyping(proposalMsgsEl, 'proposalTyping');
+      let completed = false;
+      try {
+        const res = await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ messages: proposalHistory })
+        });
+        const data = await res.json();
+        if (!res.ok || data.error) throw new Error();
+        proposalHistory.push({ role: 'assistant', content: data.reply });
+        removeTyping('proposalTyping');
+        appendBubble(proposalMsgsEl, 'bot', data.reply);
+        if (data.intake_step) updateProgressBar(data.intake_step);
+        if (data.intake_complete) {
+          completed = true;
+          proposalDone = true;
+          proposalBarFill.style.width = '100%';
+          proposalStepLbl.textContent = 'Complete';
+          fetch('/api/generate-proposal', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ intake_data: data.intake_data, conversation: proposalHistory })
+          }).catch(() => {});
+        }
+      } catch {
+        removeTyping('proposalTyping');
+        appendBubble(proposalMsgsEl, 'bot', "Something went wrong. Please try again.");
+      } finally {
+        proposalWaiting = false;
+        if (!completed) setProposalInputs(true);
+        if (!proposalDone) proposalInput.focus();
+      }
+    }
+    proposalSendBtn.addEventListener('click', sendProposalMessage);
+    proposalInput.addEventListener('keydown', e => {
+      if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendProposalMessage(); }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 110" fill="none" role="img" aria-label="RedGuard typographic logo">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400;900&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- RED — heavy, crimson, expanded -->
+  <text
+    x="10"
+    y="56"
+    font-family="'Unbounded', 'Arial Black', sans-serif"
+    font-size="56"
+    font-weight="900"
+    fill="#d91b35"
+    textLength="200"
+    lengthAdjust="spacingAndGlyphs"
+  >RED</text>
+
+  <!-- Hairline rule in crimson -->
+  <line x1="10" y1="66" x2="210" y2="66" stroke="#d91b35" stroke-width="1"/>
+
+  <!-- GUARD — lighter weight, tracked out, adaptive color -->
+  <text
+    x="10"
+    y="100"
+    font-family="'Unbounded', 'Arial Black', sans-serif"
+    font-size="26"
+    font-weight="400"
+    fill="currentColor"
+    textLength="200"
+    lengthAdjust="spacingAndGlyphs"
+  >GUARD</text>
+</svg>
